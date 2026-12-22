@@ -112,4 +112,8 @@ Nginx 502/504, crashing Docker containers, failed deployments, SSL and slow Linu
 ### Need AI that's safe for your business?
 
 [![Talk to AIMBEX](https://img.shields.io/badge/Talk_to_AIMBEX-aimbex.com-2EE58A?style=for-the-badge&labelColor=0B1220)](https://aimbex.com)
-[![Hire me](https://img.shields.io/badge/Hire_me_on-Fiver
+[![Hire me](https://img.shields.io/badge/Hire_me_on-Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white&labelColor=0B1220)](https://www.fiverr.com/rajaramees)
+
+<sub>Every change: backup → change → check → live</sub>
+
+</div>
